@@ -11,7 +11,7 @@ that can be opened directly:
     SACS input file          OrcaFlex model          Report
     ---------------          --------------          ------
     sacinp.Jacket            Jacket.yml              Jacket_report.txt
-    sacinp.Bridge            Bridge.yml              Bridge_report.txt
+    sacinp.Deck              Deck.yml                Deck_report.txt
 
 The output takes its name from the part after "sacinp.".
 
@@ -234,11 +234,3 @@ Self weight does not match SACS
 Total weight is higher than the SACS self weight
     - The total includes the applied loads. Compare the "Self weight" row,
       or choose "None" for applied loads.
-
-
-Checking the script itself
------------------------------
-    python tests/self_test.py
-
-This checks the calculations against known values. It is not needed for
-normal use.
